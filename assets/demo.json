@@ -1,0 +1,185 @@
+{
+  "kpis": {
+    "projects": 55,
+    "funding": "12.4M",
+    "events": 44,
+    "volunteers": 2630,
+    "interns": 790
+  },
+  "projects": [
+    {
+      "title": "منصة مواءمة الرؤية للبرامج",
+      "owner": "Ministry of Economy",
+      "budget": "2.3M",
+      "status": "جارٍ"
+    },
+    {
+      "title": "سجل المتحدثين الوطني",
+      "owner": "Emirate",
+      "budget": "0.8M",
+      "status": "منجز"
+    },
+    {
+      "title": "بوابة الرعايات الموحدة CSR",
+      "owner": "Private Sector",
+      "budget": "3.9M",
+      "status": "جارٍ"
+    },
+    {
+      "title": "حاضنة الابتكار الجامعي",
+      "owner": "University",
+      "budget": "2.6M",
+      "status": "جارٍ"
+    }
+  ],
+  "facilities": [
+    {
+      "name": "مركز المؤتمرات",
+      "city": "الرياض",
+      "capacity": 1200,
+      "status": "متاح"
+    },
+    {
+      "name": "قاعة الابتكار",
+      "city": "جدة",
+      "capacity": 450,
+      "status": "محجوز"
+    },
+    {
+      "name": "مسرح الجامعة",
+      "city": "الدمام",
+      "capacity": 700,
+      "status": "متاح"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "د. مها السبيعي",
+      "topic": "ذكاء اصطناعي",
+      "screening": "متحقق"
+    },
+    {
+      "name": "م. أحمد العتيبي",
+      "topic": "أمن سيبراني",
+      "screening": "بانتظار"
+    }
+  ],
+  "special": {
+    "gov": {
+      "extra": [
+        "مختبر التحديات",
+        "مواءمة الرؤية",
+        "تكامل مؤشرات أداء"
+      ],
+      "permits": true
+    },
+    "emirate": {
+      "extra": [
+        "المسح الأمني للمتحدثين",
+        "اعتماد رعاية الأمير"
+      ],
+      "permits": true
+    },
+    "private": {
+      "extra": [
+        "بوابة الرعايات CSR",
+        "الفرص الاستثمارية",
+        "التدريب التعاوني"
+      ]
+    },
+    "nonprofit": {
+      "extra": [
+        "المبادرات المتكاملة",
+        "التطوع المتخصص",
+        "حوكمة الجمعيات"
+      ]
+    },
+    "university": {
+      "extra": [
+        "اتفاقية التدريب الثلاثية",
+        "الأبحاث التطبيقية",
+        "حاضنات/مسرعات"
+      ]
+    },
+    "individual": {
+      "extra": [
+        "فحص الميول",
+        "ملف مهارات/شارات",
+        "منصة المدرب/المتحدث"
+      ]
+    },
+    "donor": {
+      "extra": [
+        "لوحة التمويل الموحّدة",
+        "اعتماد الصرف",
+        "تقارير الأثر"
+      ]
+    },
+    "partners_acc": {
+      "extra": [
+        "لوحة الشراكات",
+        "تكامل APIs",
+        "اتفاقيات الامتثال"
+      ]
+    }
+  },
+  "csr_opportunities": [
+    {
+      "title": "رعاية ملتقى الابتكار الحكومي",
+      "owner": "وزارة الاقتصاد",
+      "budget": "500k",
+      "impact": "حضور 2,000",
+      "deadline": "2025-12-15"
+    },
+    {
+      "title": "دعم برنامج التطوع المتخصص",
+      "owner": "NCNP",
+      "budget": "300k",
+      "impact": "100 منظمة",
+      "deadline": "2025-11-20"
+    }
+  ],
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "price": "0",
+      "trial": true,
+      "features": [
+        "مشروع واحد نشط",
+        "عرض عام للمكتبة"
+      ]
+    },
+    {
+      "id": "starter",
+      "name": "Starter",
+      "price": "500 SAR/شهر",
+      "trial": true,
+      "features": [
+        "5 مشاريع",
+        "3 استشارات/شهر",
+        "3 مستخدمين"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Professional",
+      "price": "2500 SAR/شهر",
+      "trial": false,
+      "features": [
+        "25 مشروع",
+        "لوحة مؤشرات متقدمة",
+        "10 مستخدمين"
+      ]
+    },
+    {
+      "id": "ent",
+      "name": "Enterprise",
+      "price": "عقد مخصص",
+      "trial": false,
+      "features": [
+        "SSO, SLA, تكاملات"
+      ]
+    }
+  ]
+}
